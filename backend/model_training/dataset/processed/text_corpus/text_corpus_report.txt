@@ -1,0 +1,11 @@
+AI Tutor DSA - Text Corpus Preparation Report
+==============================================
+
+train.jsonl: source records=207, text records=207, empty records skipped=0
+validation.jsonl: source records=25, text records=25, empty records skipped=0
+test.jsonl: source records=27, text records=27, empty records skipped=0
+
+Output folder: C:\Users\srisa\Documents\AI-TUTOR\model_training\dataset\processed\text_corpus
+
+Each output JSONL record contains one field named 'text'.
+The original split files have not been modified.

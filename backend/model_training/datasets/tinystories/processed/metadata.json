@@ -1,0 +1,40 @@
+{
+  "dataset": "TinyStories",
+  "source_file": "TinyStories-valid (1).txt",
+  "source_file_role": "The supplied file is named as a TinyStories validation split.",
+  "derived_splits_note": "Train, validation, and test partitions were generated from the supplied validation file because no train/test files were provided. These are not official TinyStories splits or independent benchmark data.",
+  "source_story_count": 21990,
+  "split_seed": 42,
+  "split_ratios": {
+    "train": 0.9,
+    "validation": 0.05,
+    "test": 0.05
+  },
+  "records": {
+    "train": 19791,
+    "validation": 1099,
+    "test": 1100
+  },
+  "token_counts_including_boundaries": {
+    "train": 4164436,
+    "validation": 235388,
+    "test": 232177
+  },
+  "tokenizer": "tokenizer\\tinystories_bpe_v1\\tokenizer.json",
+  "algorithm": "byte-level BPE",
+  "requested_vocab_size": 8000,
+  "actual_vocab_size": 8000,
+  "minimum_token_frequency": 2,
+  "special_tokens": {
+    "[PAD]": 0,
+    "[UNK]": 1,
+    "[BOS]": 2,
+    "[EOS]": 3
+  },
+  "sequence_boundaries": [
+    "[BOS]",
+    "[EOS]"
+  ],
+  "padding": "Not applied; pad dynamically when forming batches.",
+  "tokenizer_trained_on": "train split only"
+}

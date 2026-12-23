@@ -1,0 +1,20 @@
+AI Tutor DSA - BPE Tokenizer Training Report
+============================================
+Training input: C:\Users\HP\Documents\AI-Tutor-Project\backend\model_training\dataset\processed\text_corpus\train.jsonl
+Training records used: 207
+Requested vocabulary size: 1000
+Actual vocabulary size: 1000
+Minimum token frequency: 2
+Training split only: Yes
+Validation/test data used for tokenizer training: No
+
+Special tokens:
+  [PAD]: 0
+  [UNK]: 1
+  [BOS]: 2
+  [EOS]: 3
+
+Sample token count: 27
+Sample decoded text: A stack follows the LIFO principle. Binary search has O(log n) time complexity.
+
+Saved tokenizer folder: C:\Users\HP\Documents\AI-Tutor-Project\backend\model_training\tokenizer\dsa_bpe_v1

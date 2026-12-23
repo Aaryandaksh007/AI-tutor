@@ -1,0 +1,18 @@
+{
+  "algorithm": "byte-level BPE",
+  "vocab_size": 3602,
+  "requested_vocab_size": 8000,
+  "special_tokens": [
+    "<pad>",
+    "<unk>",
+    "<s>",
+    "</s>"
+  ],
+  "records_tokenized": {
+    "train": 207,
+    "validation": 25,
+    "test": 27
+  },
+  "tokenizer": "tokenizer.json",
+  "tokenized_dir": "tokenized"
+}
